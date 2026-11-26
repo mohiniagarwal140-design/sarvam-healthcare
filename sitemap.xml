@@ -33,9 +33,15 @@
   </url>
   <url>
     <loc>https://mohiniagarwal140-design.github.io/sarvam-healthcare/contact.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mohiniagarwal140-design.github.io/sarvam-healthcare/sitemap.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <!-- Individual Ayurvedic Formulations -->

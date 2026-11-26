@@ -118,6 +118,24 @@
       "ogImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80",
       "twitterCard": "summary_large_image",
       "schemaType": "ContactPage"
+    },
+    "sitemap.html": {
+      "pageId": "sitemap",
+      "label": "Sitemap — Navigation Directory Index",
+      "file": "sitemap.html",
+      "route": "sitemap.html",
+      "title": "HTML Sitemap & Navigation Directory | Sarvam Healthcare Pvt. Ltd.",
+      "description": "Explore the complete HTML sitemap and navigation directory of Sarvam Healthcare Pvt. Ltd. Browse all Ayurvedic medicine vitrines, formulation details, doctor appointments, and dispensary resources.",
+      "keywords": "Sarvam Healthcare sitemap, Ayurvedic medicine directory, herbal formulations index, online Ayurvedic doctor, dispensary locator",
+      "focusKeyword": "HTML Sitemap Directory",
+      "canonical": "sitemap.html",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogTitle": "HTML Sitemap & Navigation Directory | Sarvam Healthcare",
+      "ogDescription": "Complete structured index of all classical Ayurvedic formulations, clinical vitrines, and telemedicine services at Sarvam Healthcare.",
+      "ogImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1200&q=80",
+      "twitterCard": "summary_large_image",
+      "schemaType": "CollectionPage"
     }
   },
   "products": {
