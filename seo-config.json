@@ -136,6 +136,42 @@
       "ogImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1200&q=80",
       "twitterCard": "summary_large_image",
       "schemaType": "CollectionPage"
+    },
+    "blog.html": {
+      "pageId": "blog",
+      "label": "Journal — Clinical Research & Monographs",
+      "file": "blog.html",
+      "route": "blog.html",
+      "title": "Clinical Journal & Ayurvedic Science | Sarvam Healthcare Pvt. Ltd.",
+      "description": "Explore evidence-based Ayurvedic research, clinical herb monographs, adaptogen science, and classical formulation insights from Sarvam Healthcare's medical team.",
+      "keywords": "Ayurvedic clinical journal, Ashwagandha research, evidence based Ayurveda, herbal pharmacognosy, Charaka Samhita science, Sarvam Healthcare blog",
+      "focusKeyword": "Ayurvedic clinical journal",
+      "canonical": "blog.html",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogTitle": "Clinical Journal & Evidence-Based Ayurveda | Sarvam Healthcare",
+      "ogDescription": "Peer-reviewed Ayurvedic research, botanical pharmacognosy, and integrative clinical health guides curated by licensed Vaidyas.",
+      "ogImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1200&q=80",
+      "twitterCard": "summary_large_image",
+      "schemaType": "CollectionPage"
+    },
+    "blog/ashwagandha-benefits.html": {
+      "pageId": "blog-ashwagandha",
+      "label": "Article — Ashwagandha Science & Safety Guide",
+      "file": "blog/ashwagandha-benefits.html",
+      "route": "blog/ashwagandha-benefits.html",
+      "title": "Ashwagandha Benefits: Uses, Science-Backed Effects & Safety Guide | Sarvam Healthcare",
+      "description": "Explore science-backed Ashwagandha benefits for stress, sleep, and energy, plus dosage tables, real-life examples, and safety tips.",
+      "keywords": "Ashwagandha Benefits, Benefits of Ashwagandha, Ashwagandha Uses, Ashwagandha for Stress, Ashwagandha for Sleep, Ashwagandha Side Effects, Withania somnifera, KSM-66, Ayurvedic adaptogen",
+      "focusKeyword": "Ashwagandha Benefits",
+      "canonical": "blog/ashwagandha-benefits.html",
+      "robots": "index, follow",
+      "ogType": "article",
+      "ogTitle": "Ashwagandha Benefits: Uses, Science-Backed Effects & Safety Guide",
+      "ogDescription": "Explore science-backed Ashwagandha benefits for stress, sleep, and energy, plus dosage tables, real-life examples, and clinical safety precautions.",
+      "ogImage": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1200&q=80",
+      "twitterCard": "summary_large_image",
+      "schemaType": "MedicalWebPage"
     }
   },
   "products": {
