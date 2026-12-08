@@ -1,4 +1,4 @@
-# Sarvam Healthcare Pvt. Ltd. - Robots Exclusion File
+# Lavkush Ayurvedic Bhandar - Robots Exclusion File
 User-agent: *
 Allow: /
 Disallow: /seo-admin.html

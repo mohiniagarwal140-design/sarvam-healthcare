@@ -1,5 +1,5 @@
 /**
- * Sarvam Healthcare Pvt. Ltd. - Verified Product Catalogue
+ * Lavkush Ayurvedic Bhandar - Verified Product Catalogue
  * Source of truth for product showcase, showroom displays, and WhatsApp enquiry routing.
  */
 const SARVAM_WHATSAPP_NUMBER = "919876543210";
@@ -8,7 +8,7 @@ const SARVAM_HELPLINE_DISPLAY = "+91 (011) 4988-7200";
 
 function getWhatsAppEnquiryUrl(productName, context = "enquiry") {
   const cleanName = productName ? productName.trim() : "Ayurvedic medicines";
-  const message = `Hello Sarvam Healthcare, I would like to enquire about ${cleanName}. Please share more information.`;
+  const message = `Hello Lavkush Ayurvedic Bhandar, I would like to enquire about ${cleanName}. Please share more information.`;
   return `https://wa.me/${SARVAM_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
@@ -16,7 +16,7 @@ const SARVAM_PRODUCTS = [
   {
     id: 101,
     slug: "amrit-rasayana-gold",
-    name: "Sarvam Amrit Rasayana Gold",
+    name: "Lavkush Amrit Rasayana Gold",
     sanskritName: "अमृत रसायन स्वर्ण युक्त",
     category: "vitality",
     categoryLabel: "Rasayana & Vitality",

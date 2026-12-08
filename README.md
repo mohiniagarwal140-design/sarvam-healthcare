@@ -1,8 +1,8 @@
-# Sarvam Healthcare Pvt Ltd
+# Lavkush Ayurvedic Bhandar
 
 > **Classical Ayurvedic Wisdom. Formulated with Modern Molecular Precision.**
 
-Official multi-page website repository for **Sarvam Healthcare Pvt Ltd**, an Ayurvedic healthcare brand uniting classical Ayurvedic science (*Charaka Samhita*, *Sushruta Samhita*) with modern pharmacological validation (HPLC molecular fingerprinting, supercritical CO2 extraction, ICP-MS heavy metal screening).
+Official multi-page website repository for **Lavkush Ayurvedic Bhandar**, an Ayurvedic healthcare brand uniting classical Ayurvedic science (*Charaka Samhita*, *Sushruta Samhita*) with modern pharmacological validation (HPLC molecular fingerprinting, supercritical CO2 extraction, ICP-MS heavy metal screening).
 
 ---
 
@@ -65,4 +65,4 @@ sarvam-healthcare/
 * **Certifications**: AYUSH Premium Mark, WHO-GMP Certified Facility, ISO 9001:2015, NABL ISO/IEC 17025 Accredited Laboratory Testing
 * **Headquarters**: Plot 44, Bio-Pharma Herbal Park, Sector 18, Udyog Vihar, Gurugram, Haryana - 122015, India.
 
-© 2026 Sarvam Healthcare Pvt Ltd. All rights reserved.
+© 2026 Lavkush Ayurvedic Bhandar. All rights reserved.
